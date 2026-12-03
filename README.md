@@ -10,9 +10,6 @@ Afin de vous faciliter ta tache, j'ai créé une macro qui va chercher nos élus
 <img width="474" height="205" alt="image" src="https://github.com/user-attachments/assets/465f6f78-f9d6-45c5-8a3c-0c404ffc52fb" />
 
 ICI
-
-(https:contact-elus.ok.html)
-
 (https://github.com/user-attachments/files/35812996/contact-elus.ok.html)
 
 [Uploa<!DOCTYPE html>
