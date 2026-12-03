@@ -11,7 +11,7 @@ Afin de vous faciliter ta tache, j'ai créé une macro qui va chercher nos élus
 
 ICI
 
-(https:contact-elus ok.html)
+(https:contact-elus.ok.html)
 
 (https://github.com/user-attachments/files/35812996/contact-elus.ok.html)
 
