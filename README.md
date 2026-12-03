@@ -7,7 +7,7 @@ Afin de vous faciliter ta tache, j'ai créé une macro qui va chercher nos élus
 - Il vous faudra ouvrir Gmail dans un explorateur (chrome par exemple)
 - puis double cliquer sur la macro :   contact-élus ok.html
 <img width="474" height="205" alt="image" src="https://github.com/user-attachments/assets/465f6f78-f9d6-45c5-8a3c-0c404ffc52fb" />
-
+ICI
 [contact-elus ok.html]
 
 [Uploa<!DOCTYPE html>
